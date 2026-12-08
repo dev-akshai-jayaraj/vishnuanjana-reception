@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.local
+
+# Raw client material (WhatsApp photos/video, downloaded song, previews) — not part of the site
+client_suggestions/
