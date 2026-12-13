@@ -667,6 +667,17 @@ main:not(.is-open) .hero__content {
   gap: 0.6rem;
 }
 
+.event--morning {
+  margin-bottom: 1.5rem;
+}
+
+.sun-mark__rays {
+  stroke: var(--gold-light);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
 .moon-mark {
   width: 72px;
   height: 45px;

@@ -9,10 +9,10 @@ The page runs in this order:
 
 1. **Welcome screen.** A frosted card sits over the dimmed couple photo. Guests tap **View Invitation**, the card dissolves and the music starts.
 2. **Hero.** A full-screen photo, tinted towards night-time navy, with the names in gold script.
-3. **Navigation bar.** Couple · Evening · Moments · Countdown. It highlights the section in view.
+3. **Navigation bar.** Couple · Events · Moments · Countdown. It highlights the section in view.
 4. **Invitation text.** Ends with the Thalikettu venue (Guruvayur Sree Krishna Temple).
 5. **The Couple.** Glass cards with gold monogram medallions (Vishnu first, then Anjana).
-6. **The Evening.** The reception card shows a moon and stars, the date, time and venue, and calendar buttons.
+6. **The Celebrations.** A Wedding Celebration card (morning, 10:30 AM, same venue), then the reception card, which shows a moon and stars, the date, time and venue, and calendar buttons.
 7. **Our Moments.** A photo grid. Tap any photo to open the full-screen viewer.
 8. **Countdown.** Four glass tiles.
 9. **Footer.** Families, hashtag and month.

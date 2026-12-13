@@ -33,6 +33,14 @@ export const reception = {
     map: "https://www.google.com/maps/search/?api=1&query=MD+Convention+Centre+Konathukunnu",
   },
 
+  // Morning function — its own card above the evening reception, at the reception venue.
+  // (Client, 13 Dec 2026: the morning function is the wedding celebration, 10:30, MD Convention Centre Konathukunnu.)
+  morning: {
+    title: "Wedding Celebration",
+    time: "10:30 AM",
+    // Same day and venue as the reception (date, venue and map come from above).
+  },
+
   // The wedding ceremony (morning) — mentioned under the invitation text, venue only.
   ceremony: {
     title: "Thalikettu",

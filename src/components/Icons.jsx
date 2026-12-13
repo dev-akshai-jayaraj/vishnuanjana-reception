@@ -34,3 +34,13 @@ export const MoonIcon = () => (
     <path className="moon-mark__star" d="M56 28l.6 1.6l1.6.6l-1.6.6L56 32.4l-.6-1.6l-1.6-.6l1.6-.6z" />
   </svg>
 );
+
+export const SunIcon = () => (
+  <svg className="moon-mark sun-mark" viewBox="0 0 64 40" aria-hidden="true">
+    <circle className="moon-mark__moon" cx="32" cy="20" r="8.5" />
+    <path
+      className="sun-mark__rays"
+      d="M32 4v5M32 31v5M16 20h5M43 20h5M20.7 8.7l3.5 3.5M39.8 27.8l3.5 3.5M20.7 31.3l3.5-3.5M39.8 12.2l3.5-3.5"
+    />
+  </svg>
+);

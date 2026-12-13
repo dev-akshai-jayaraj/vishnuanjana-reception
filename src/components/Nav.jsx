@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 const LINKS = [
   ["couple", "Couple"],
-  ["evening", "Evening"],
+  ["evening", "Events"],
   ["moments", "Moments"],
   ["countdown", "Countdown"],
 ];
